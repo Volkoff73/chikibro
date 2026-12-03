@@ -216,12 +216,12 @@ select {
   flex-shrink: 0;
 }
 
-.brand-mark {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--accent-pink);
-  box-shadow: 0 0 16px var(--accent-pink), 0 0 32px var(--accent-purple);
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 10px rgba(238, 62, 178, 0.45));
 }
 
 .brand-text {
@@ -451,6 +451,13 @@ select {
   flex-direction: column;
   align-items: flex-start;
   gap: 14px;
+}
+
+.stage-logo {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 18px rgba(238, 62, 178, 0.55));
 }
 
 .neon-kicker {
